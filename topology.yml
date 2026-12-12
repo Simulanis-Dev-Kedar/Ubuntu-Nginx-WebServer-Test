@@ -3,7 +3,7 @@ name: mcte-nginx-test
 hosts:
   - name: nginx
     base_box:
-      image: Ubuntu-Nginx-WebServer
+      image: Ubuntu-Nginx-WebServer-v1.1
       mgmt_user: ubuntu
     flavor: mcte.webdashboard
 
